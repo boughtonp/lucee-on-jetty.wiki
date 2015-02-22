@@ -30,7 +30,7 @@ location is a WEB-INF directory within the webroot, but this is not recommended.
 ## context path, contextPath
 
 The context path can be used to differentiate multiple contexts on a single 
-host - it is a prefix to the [request uri] that indicates which webapp a URL
+host - it is a prefix to the [request url] that indicates which webapp a URL
 is referring to.
 
 If all contexts are on their own hosts, the context path is unnecessary and set
@@ -320,3 +320,13 @@ within the same parent directory, though you can if you wish).
 Lucee on Jetty default configuration has the webroot at lucee-base/webapps/ROOT
 
 
+  [virtualHosts]: #virtual-host-virtualhosts
+  [context]: #context-webapp-webappcontext
+  [request url]: #request-url
+  [jetty-home]: #jetty-home
+  [lco]: #lco
+  [lucee-server]: #lucee-server
+  [servlet]: #servlet
+  [hostname]: #host-hostname
+  [Server Admin]: #server-admin
+  [resourceBase]: #resource-base-resourcebase
