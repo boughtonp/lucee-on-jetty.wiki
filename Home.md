@@ -7,7 +7,7 @@ Lucee on Jetty is a project to provide a Lucee package that is easy to use and
 provides a fully functional & capable web server, with extensive documentation
 on how everything has been done, so it can be understood and adapted as needed.
 
-  Homepage: http://sorcerersisle.com/projects:lucee-on-jetty
+> Homepage: http://sorcerersisle.com/projects:lucee-on-jetty
 
 This wiki documentation aims to be a compehensive guide, but you should also
 check out the readme files in each directory that give basic information and
@@ -24,8 +24,8 @@ cover a subject in more detail.
 
 The documentation homepages for these are:
 
-  Jetty: http://www.eclipse.org/jetty/documentation/current/
-  Lucee: https://bitbucket.org/lucee/lucee/wiki/Home
+> Jetty: http://www.eclipse.org/jetty/documentation/current/<br/>
+> Lucee: https://bitbucket.org/lucee/lucee/wiki/Home
 
 ### A Note on Jetty Documentation
 
